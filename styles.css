@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #111;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #00e676; /* verde moderno */
+  font-weight: bold;
+}
+
+.banner-toggle {
+  background: #ff3d00; /* rojo moderno */
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.banner {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  right: 0;
+  background: #222;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  transform: translateY(-200px);
+  transition: transform 0.5s ease-in-out;
+  z-index: 999;
+}
+
+.banner.show {
+  transform: translateY(0);
+}
+
+.banner a {
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+main {
+  padding-top: 120px;
+}
+
+.bloque {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 900px;
+  background: #fff;
+  border-left: 8px solid #00e676;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.video-section {
+  text-align: center;
+}
+
+.video-section iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+  margin-top: 20px;
+}
